@@ -66,6 +66,13 @@ body{font-family:Arial,Helvetica,sans-serif;letter-spacing:0;font-size:14px;line
 .action-card .cite{color:#344e47;border-color:#a9c5bc;background:transparent}
 .action-card .action-item:last-child .cite{border-color:#afc2c8;color:#40545c}
 @media(max-width:760px){.action-card .action-grid{grid-template-columns:1fr}}
+
+/* Unified corner tokens: content surfaces and compact controls. */
+:root{--radius-surface:24px;--radius-control:12px}
+.hero-answer,.analysis-grid .chart-card,.analysis-grid .insight-card,.report-row,.empty,.docs .card,.action-card .action-item,.action-card .action-item:last-child,.node{border-radius:var(--radius-surface)}
+.home-main .composer,.followup .composer,.dialog{border-radius:var(--radius-surface)!important}
+.primary,.secondary,.ghost,.new,.close,.dialog input,.followup .primary{border-radius:var(--radius-control)!important}
+.nav,.history,.toast{border-radius:var(--radius-control)!important}
 </style></head><body>
 <script type="application/json" id="submission-meta">{"name":"","date":"2026-12-09","time":""}</script>
 <div class="shell"><aside><div class="brand"><div class="logo"><svg class="icon" viewBox="0 0 24 24" style="width:26px;height:26px;stroke-width:2.3"><path d="M3 5l9 15 9-15M7 5l5 8 5-8"/></svg></div><div><b>Вектор</b><small>Финансовая аналитика</small></div></div><button class="primary new" data-act="home"><span data-ico="plus"></span> Новый анализ</button><div class="section-label">Рабочее пространство</div><button class="nav active" data-nav="analysis" data-act="home"><span data-ico="chart"></span> Аналитика</button><button class="nav" data-nav="reports" data-act="reports"><span data-ico="folder"></span> Отчёты <span id="report-count" style="margin-left:auto;font-size:11px"></span></button><button class="nav" data-act="quality"><span data-ico="database"></span> Качество данных</button><div class="section-label">История анализов</div><div id="history"></div><div class="sidebar-bottom"><button class="nav" data-nav="docs" data-act="docs"><span data-ico="doc"></span> О решении</button><div class="avatar"><div class="avatar-circle">ФД</div><div><b>Финансовый директор</b><small>Группа «Вектор»</small></div></div></div></aside><div class="main"><header class="top"><div class="crumb"><span>Рабочее пространство</span><span data-ico="chevron"></span><b id="crumb">Аналитика</b></div><div class="topright"><span class="period"><span data-ico="calendar"></span> II–III кв. 2026</span></div></header><div class="meta-strip"><span id="meta-display"></span><button class="text-btn" data-act="meta">Реквизиты работы</button></div><main class="content" id="main"></main></div></div>
